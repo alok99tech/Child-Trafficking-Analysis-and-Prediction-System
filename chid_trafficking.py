@@ -23,21 +23,21 @@ bg_label.place(x=0, y=0, relwidth=1, relheight=1)
 
 #Login page
 
-frame=tk.Frame(root,bg="#FFF8E1",width=400,height=400)
+frame=tk.Frame(root,bg="#1E1E1E",width=400,height=400,highlightbackground="#B11226",highlightthickness=2)
 frame.place(x=500,y=300)
 
 
-heading=tk.Label(frame,text="     Login Page           ",font=("Arial",20))
+heading=tk.Label(frame,text="Login Page",font=("Arial",20,"bold"),fg="white",bg="#1E1E1E")
 heading.grid(row=0,column=1)
 
-label=tk.Label(frame,text="User :- ",font=("Arial",16))
+label=tk.Label(frame,text="User :- ",font=("Arial",16),fg="white",bg="#1E1E1E")
 label.grid(row=3,column=0)
-e1=tk.Entry(frame)
+e1=tk.Entry(frame,bg="#2B2B2B",fg="white",insertbackground="white")
 e1.grid(row=3,column=1)
 
-label1=tk.Label(frame,text="Password :- ",font=("Arial",16))
+label1=tk.Label(frame,text="Password :- ",font=("Arial",16),fg="white",bg="#1E1E1E")
 label1.grid(row=4,column=0)
-e2=tk.Entry(frame,show="*")
+e2=tk.Entry(frame,show="*",bg="#2B2B2B",fg="white",insertbackground="white")
 e2.grid(row=4,column=1)
 
 #sumbit button
@@ -436,10 +436,10 @@ def sumbit():
     else:
         messagebox.showinfo("login","invalid details")
 
-btn2=tk.Button(frame,text="Sumbit",command=sumbit).grid(row=6,column=0)
+btn2=tk.Button(frame,text="Sumbit",command=sumbit,bg="#B11226",fg="white",font=("Arial",12,"bold"),activebackground="#E63946").grid(row=6,column=0)
 
 #Quit button
-btn3=tk.Button(frame,text="Quit",command=root.destroy).grid(row=6,column=1)
+btn3=tk.Button(frame,text="Quit",command=root.destroy,bg="#555555",fg="white",font=("Arial",12,"bold")).grid(row=6,column=1)
 
 #signup button
 
@@ -457,42 +457,42 @@ def new_user():
     bg_labe = tk.Label(second, image=second.bg_phot)
     bg_labe.place(x=0, y=0, relwidth=1, relheight=1)
 
-    second_frame=tk.Frame(second,bg="#FFF8E1",width=400,height=400)
+    second_frame=tk.Frame(second,bg="#1E1E1E",width=400,height=420,highlightbackground="#B11226",highlightthickness=2)
     second_frame.place(x=500,y=300)
     
     #sign up form
-    tk.Label(second_frame,text="SIGN UP",font=("Ariel",20)).grid(row=0,column=1)
-    tk.Label(second_frame,text="Name/User :- ",font=("Ariel",16)).grid(row=1,column=0)
-    en1=tk.Entry(second_frame)
+    tk.Label(second_frame,text="SIGN UP",font=("Arial",20,"bold"),fg="white",bg="#1E1E1E").grid(row=0,column=1)
+    tk.Label(second_frame,text="Name/User :- ",font=("Arial",16),fg="white",bg="#1E1E1E").grid(row=1,column=0)
+    en1=tk.Entry(second_frame,bg="#2B2B2B",fg="white",insertbackground="white")
     en1.grid(row=1,column=1)
 
-    tk.Label(second_frame,text="Email :-  ",font=("Ariel",16)).grid(row=2,column=0)
-    en2=tk.Entry(second_frame)
+    tk.Label(second_frame,text="Email :-  ",font=("Arial",16),fg="white",bg="#1E1E1E").grid(row=2,column=0)
+    en2=tk.Entry(second_frame,bg="#2B2B2B",fg="white",insertbackground="white")
     en2.grid(row=2,column=1)
 
     gender=tk.StringVar()
     gender.set("Male")
 
-    tk.Label(second_frame,text="Gender :- ",font="ariel 16 ").grid(row=3,column=0)
+    tk.Label(second_frame,text="Gender :- ",font=("Arial",16),fg="white",bg="#1E1E1E").grid(row=3,column=0)
 
-    tk.Radiobutton(second_frame,text="Male",variable=gender,value="Male").grid(row=3,column=1)
-    tk.Radiobutton(second_frame,text="Female",variable=gender,value="Female").grid(row=3,column=2)
-    tk.Radiobutton(second_frame,text="others",variable=gender,value="others").grid(row=3,column=3)
+    tk.Radiobutton(second_frame,text="Male",variable=gender,value="Male",bg="#1E1E1E",fg="white",selectcolor="#1E1E1E").grid(row=3,column=1)
+    tk.Radiobutton(second_frame,text="Female",variable=gender,value="Female",bg="#1E1E1E",fg="white",selectcolor="#1E1E1E").grid(row=3,column=2)
+    tk.Radiobutton(second_frame,text="others",variable=gender,value="others",bg="#1E1E1E",fg="white",selectcolor="#1E1E1E").grid(row=3,column=3)
 
     age=tk.StringVar()
     age.set("18-")
 
-    tk.Label(second_frame,text="Age :- ",font="ariel 16 ").grid(row=4,column=0)
+    tk.Label(second_frame,text="Age :- ",font=("Arial",16),fg="white",bg="#1E1E1E").grid(row=4,column=0)
 
-    tk.Radiobutton(second_frame,text="18 above",variable=age,value="18+").grid(row=4,column=1)
-    tk.Radiobutton(second_frame,text="less than 18",variable=age,value="18-").grid(row=4,column=2)
+    tk.Radiobutton(second_frame,text="18 above",variable=age,value="18+",bg="#1E1E1E",fg="white",selectcolor="#1E1E1E").grid(row=4,column=1)
+    tk.Radiobutton(second_frame,text="less than 18",variable=age,value="18-",bg="#1E1E1E",fg="white",selectcolor="#1E1E1E").grid(row=4,column=2)
 
-    tk.Label(second_frame,text="City :-  ",font=("Ariel",16)).grid(row=5,column=0)
-    en3=tk.Entry(second_frame)
+    tk.Label(second_frame,text="City :-  ",font=("Arial",16),fg="white",bg="#1E1E1E").grid(row=5,column=0)
+    en3=tk.Entry(second_frame,bg="#2B2B2B",fg="white",insertbackground="white")
     en3.grid(row=5,column=1)
 
-    tk.Label(second_frame,text="Password :-  ",font=("Ariel",16)).grid(row=6,column=0)
-    en4=tk.Entry(second_frame,show="*")
+    tk.Label(second_frame,text="Password :-  ",font=("Arial",16),fg="white",bg="#1E1E1E").grid(row=6,column=0)
+    en4=tk.Entry(second_frame,show="*",bg="#2B2B2B",fg="white",insertbackground="white")
     en4.grid(row=6,column=1)
 
     def sub():
@@ -522,13 +522,13 @@ def new_user():
                 print("connection unsuccefull")
 
     
-    sumbit_button=tk.Button(second_frame,text="Sumbit",command=sub).grid(row=7,column=0)
-    quit_button=tk.Button(second_frame,text="Quit",command=second.destroy).grid(row=7,column=1)
+    sumbit_button=tk.Button(second_frame,text="Sumbit",command=sub,bg="#B11226",fg="white",font=("Arial",12,"bold"),activebackground="#E63946").grid(row=7,column=0)
+    quit_button=tk.Button(second_frame,text="Quit",command=second.destroy,bg="#555555",fg="white",font=("Arial",12,"bold")).grid(row=7,column=1)
 
 
     
 
-btn4=tk.Button(frame,text="New/Sign up",command=new_user).grid(row=6,column=2)
+btn4=tk.Button(frame,text="New/Sign up",command=new_user,bg="#444444",fg="white",font=("Arial",12,"bold")).grid(row=6,column=2)
 
 
 root.mainloop()
